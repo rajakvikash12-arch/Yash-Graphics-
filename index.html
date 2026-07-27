@@ -1,113 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Yash Graphics Gwalior - All Type of Printing & Graphic Design Solutions.">
-<title>Yash Graphics | Printing & Graphic Design | Gwalior</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Yash Graphics Gwalior - Printing, Branding and Graphic Design">
+<title>Yash Graphics | Gwalior Printing & Design</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,Helvetica,sans-serif;background:#f7f7fb;color:#17171c;line-height:1.5}
-a{text-decoration:none;color:inherit}
-header{background:#11111a;color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 15px #0002}
-.nav{max-width:1100px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between}
-.logo{font-size:24px;font-weight:800}.logo span{color:#ffb000}
-nav a{margin-left:20px;font-size:14px;color:#ddd}
-.hero{background:linear-gradient(135deg,#12121b 0%,#27203d 55%,#5c2b85 100%);color:#fff}
-.hero-inner{max-width:1100px;margin:auto;padding:85px 20px 90px;display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center}
-.badge{display:inline-block;background:#ffb000;color:#111;padding:7px 13px;border-radius:30px;font-weight:700;font-size:12px;margin-bottom:18px}
-h1{font-size:clamp(42px,7vw,72px);line-height:.98;margin-bottom:20px}
-h1 span{color:#ffb000}
-.hero p{font-size:18px;color:#ddd;max-width:650px}
-.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;padding:13px 20px;border-radius:10px;font-weight:700}
-.primary{background:#ffb000;color:#111}.secondary{border:1px solid #ffffff55;background:#ffffff12}
-.print-card{background:#ffffff12;border:1px solid #ffffff22;border-radius:24px;padding:30px;text-align:center;backdrop-filter:blur(8px)}
-.print-icon{font-size:80px;margin-bottom:8px}.print-card h3{font-size:24px}.print-card p{color:#ccc;margin-top:8px}
-section{max-width:1100px;margin:auto;padding:70px 20px}
-.section-title{text-align:center;font-size:34px;margin-bottom:10px}.section-sub{text-align:center;color:#666;margin-bottom:35px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:#fff;border:1px solid #e8e8ee;border-radius:18px;padding:25px;box-shadow:0 8px 25px #00000008}
-.card .icon{font-size:35px}.card h3{margin:10px 0 6px}.card p{color:#666;font-size:14px}
-.offer{background:#ffb000;border-radius:24px;padding:35px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-.offer h2{font-size:30px}.offer p{margin-top:5px}
-footer{background:#11111a;color:#ddd;padding:45px 20px}.footer-inner{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
-.footer-title{font-size:22px;font-weight:800;color:white}.footer-title span{color:#ffb000}
-footer p{color:#aaa;margin-top:7px}
-.float{position:fixed;right:18px;bottom:18px;background:#20c76a;color:#fff;padding:14px 18px;border-radius:50px;font-weight:800;box-shadow:0 8px 25px #0003;z-index:20}
-@media(max-width:750px){nav{display:none}.hero-inner{grid-template-columns:1fr;padding-top:60px}.print-card{display:none}.grid{grid-template-columns:1fr 1fr}.offer{display:block}.offer .btn{margin-top:20px}}
-@media(max-width:480px){.grid{grid-template-columns:1fr}section{padding:55px 18px}.hero-inner{padding-left:18px;padding-right:18px}}
-</style>
-</head>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;color:#17171d;background:#f7f7fa;line-height:1.5}
+a{text-decoration:none;color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:#111119ee;color:#fff;border-bottom:1px solid #ffffff15}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:24px;font-weight:900}.logo b,.gold{color:#ffb31a}nav a{font-size:14px;margin-left:20px;color:#ddd}
+.hero{background:linear-gradient(135deg,#111119,#292144 60%,#51266f);color:#fff}.hero .wrap{padding-top:85px;padding-bottom:85px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:#ffb31a;color:#111;padding:7px 13px;border-radius:50px;font-weight:800;font-size:11px}h1{font-size:clamp(44px,7vw,76px);line-height:.98;margin:18px 0}.hero p{max-width:650px;color:#ddd;font-size:18px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:14px 20px;border-radius:11px;font-weight:800}.primary{background:#ffb31a;color:#111}.dark{background:#ffffff12;border:1px solid #ffffff40;color:#fff}
+.visual{padding:35px;border:1px solid #ffffff25;border-radius:28px;background:#ffffff10;text-align:center}.visual .big{font-size:78px}.visual h3{font-size:25px;margin:8px 0 0}.visual p{font-size:14px;margin:5px auto}
+section{padding:72px 0}.title{text-align:center;font-size:36px}.sub{text-align:center;color:#666;margin:8px auto 35px;max-width:680px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e8e8ef;border-radius:18px;padding:24px;box-shadow:0 8px 25px #00000009}.icon{font-size:35px}.card h3{margin:10px 0 5px}.card p{font-size:14px;color:#666}
+.offer{background:linear-gradient(120deg,#ffb31a,#ffd56c);border-radius:25px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:25px}.offer h2{font-size:32px}.black{background:#111;color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:#111119;color:#fff;border-radius:18px;padding:25px}.num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#ffb31a;color:#111;font-weight:900}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}footer{background:#111119;color:#aaa;padding:45px 0}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot strong{color:#fff;font-size:22px}.foot b{color:#ffb31a}
+.float{position:fixed;right:18px;bottom:18px;background:#20c76a;color:#fff;padding:14px 19px;border-radius:50px;font-weight:900;z-index:30}
+@media(max-width:760px){nav{display:none}.hero .wrap{grid-template-columns:1fr}.visual{display:none}.grid,.steps{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}.offer{display:block}.offer .btn{margin-top:20px}}
+@media(max-width:480px){.grid,.steps{grid-template-columns:1fr}.wrap{padding:0 16px}section{padding:55px 0}}
+</style></head>
 <body>
+<header><div class="wrap nav"><div class="logo">Yash <b>Graphics</b></div>
+<nav><a href="#services">Services</a><a href="#offers">Offers</a><a href="#process">How It Works</a><a href="#contact">Contact</a></nav></div></header>
 
-<header>
-  <div class="nav">
-    <div class="logo">Yash <span>Graphics</span></div>
-    <nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  </div>
-</header>
+<section class="hero"><div class="wrap"><div>
+<span class="tag">GWALIOR • PRINTING • DESIGN • BRANDING</span>
+<h1>Make your brand<br><span class="gold">stand out.</span></h1>
+<p>All Type of Printing & Graphic Design Solutions. Professional printing for businesses, shops, events, schools and personal needs.</p>
+<div class="buttons"><a class="btn primary" target="_blank" href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics,%20mujhe%20printing%20ka%20order%20karna%20hai.">💬 WhatsApp Order</a>
+<a class="btn dark" href="tel:+918269100710">📞 Call 8269100710</a></div></div>
+<div class="visual"><div class="big">🖨️</div><h3>Yash Graphics</h3><p>Design • Print • Branding</p><p>Fast • Professional • Reliable</p></div></div></section>
 
-<div class="hero">
-  <div class="hero-inner">
-    <div>
-      <div class="badge">GWALIOR'S PRINTING & DESIGN SOLUTION</div>
-      <h1>Print it.<br><span>Make it stand out.</span></h1>
-      <p>All Type of Printing & Graphic Design Solutions — professional printing for business, branding, events and everyday needs.</p>
-      <div class="buttons">
-        <a class="btn primary" href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics,%20mujhe%20printing%20ka%20order%20karna%20hai." target="_blank">WhatsApp Order</a>
-        <a class="btn secondary" href="tel:+918269100710">Call Now • 8269100710</a>
-      </div>
-    </div>
-    <div class="print-card">
-      <div class="print-icon">🖨️</div>
-      <h3>Yash Graphics</h3>
-      <p>Design • Print • Branding</p>
-      <p>Fast • Professional • Reliable</p>
-    </div>
-  </div>
-</div>
+<section id="services"><div class="wrap"><h2 class="title">Our Printing Services</h2><p class="sub">Design and printing for business, branding, events and everyday needs.</p>
+<div class="grid">
+<div class="card"><div class="icon">💳</div><h3>Visiting Cards</h3><p>Creative business cards with premium finishing options.</p></div>
+<div class="card"><div class="icon">🪧</div><h3>Flex & Banners</h3><p>Promotional banners, flex boards and event displays.</p></div>
+<div class="card"><div class="icon">🏷️</div><h3>Sticker & Labels</h3><p>Product labels, bottle stickers and custom stickers.</p></div>
+<div class="card"><div class="icon">💍</div><h3>Wedding Printing</h3><p>Wedding cards, invitations and event stationery.</p></div>
+<div class="card"><div class="icon">📄</div><h3>Pamphlet & Brochure</h3><p>Flyers, brochures and marketing material.</p></div>
+<div class="card"><div class="icon">📋</div><h3>Letterhead & Stationery</h3><p>Professional office stationery and business prints.</p></div>
+<div class="card"><div class="icon">🍽️</div><h3>Menu Cards</h3><p>Restaurant, café and food business menu designs.</p></div>
+<div class="card"><div class="icon">📦</div><h3>Packaging & Branding</h3><p>Product packaging, branding cards and promotional material.</p></div>
+<div class="card"><div class="icon">🎨</div><h3>Graphic Design</h3><p>Posters, social creatives, logos and print-ready designs.</p></div>
+</div></div></section>
 
-<section id="services">
-  <h2 class="section-title">Our Services</h2>
-  <p class="section-sub">Everything you need for printing, branding and graphic design.</p>
-  <div class="grid">
-    <div class="card"><div class="icon">💳</div><h3>Visiting Cards</h3><p>Professional business cards with premium finishing options.</p></div>
-    <div class="card"><div class="icon">🪧</div><h3>Flex & Banners</h3><p>Eye-catching banners, flex and promotional displays.</p></div>
-    <div class="card"><div class="icon">🏷️</div><h3>Sticker & Label</h3><p>Product labels, bottle stickers and custom stickers.</p></div>
-    <div class="card"><div class="icon">💍</div><h3>Wedding Printing</h3><p>Wedding cards, invitation materials and event stationery.</p></div>
-    <div class="card"><div class="icon">📄</div><h3>Pamphlet & Brochure</h3><p>Marketing flyers, brochures and promotional print material.</p></div>
-    <div class="card"><div class="icon">🏢</div><h3>Business Branding</h3><p>Letterheads, menus, packaging, cards and complete branding.</p></div>
-    <div class="card"><div class="icon">🎨</div><h3>Graphic Design</h3><p>Creative designs for social media, ads, posters and print.</p></div>
-    <div class="card"><div class="icon">📚</div><h3>School Printing</h3><p>School stationery, covers, labels, certificates and more.</p></div>
-    <div class="card"><div class="icon">🖨️</div><h3>Custom Printing</h3><p>Tell us what you need — we can design and print it.</p></div>
-  </div>
-</section>
+<section id="offers"><div class="wrap"><div class="offer"><div><h2>Special Printing Offers</h2><p>Ask us for current bulk-printing and business offers.</p></div>
+<a class="btn black" target="_blank" href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics,%20mujhe%20current%20printing%20offers%20chahiye.">Get Offer →</a></div></div></section>
 
-<section id="about">
-  <div class="offer">
-    <div><h2>Need a design or print job?</h2><p>Send your requirement on WhatsApp and get started.</p></div>
-    <a class="btn" style="background:#111;color:white" href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics,%20I%20want%20a%20quote." target="_blank">Get a Quote →</a>
-  </div>
-</section>
+<section id="process"><div class="wrap"><h2 class="title">How It Works</h2><p class="sub">Simple process — send your requirement and we take care of the rest.</p>
+<div class="steps"><div class="step"><span class="num">1</span><h3>Send Requirement</h3><p>WhatsApp your text, size, quantity or design idea.</p></div>
+<div class="step"><span class="num">2</span><h3>Design & Confirm</h3><p>We prepare the design and confirm it before printing.</p></div>
+<div class="step"><span class="num">3</span><h3>Print & Collect</h3><p>Your final print is prepared for collection.</p></div></div></div></section>
 
-<section id="contact">
-  <h2 class="section-title">Contact Yash Graphics</h2>
-  <p class="section-sub">Visit us or contact us for your next printing project.</p>
-  <div class="grid">
-    <div class="card"><div class="icon">📍</div><h3>Our Location</h3><p>Old High Court, Near Giriraj Ji Temple, Lashkar, Gwalior, Madhya Pradesh</p></div>
-    <div class="card"><div class="icon">📞</div><h3>Call Us</h3><p><a href="tel:+918269100710">8269100710</a></p></div>
-    <div class="card"><div class="icon">💬</div><h3>WhatsApp</h3><p><a href="https://wa.me/918269100710" target="_blank">Chat with Yash Graphics</a></p></div>
-  </div>
-</section>
+<section id="contact"><div class="wrap"><h2 class="title">Contact Yash Graphics</h2><p class="sub">Ready to print? Contact us today.</p>
+<div class="contact"><div class="card"><div class="icon">📍</div><h3>Visit Our Shop</h3><p>Old High Court, Near Giriraj Ji Temple, Lashkar, Gwalior, Madhya Pradesh</p></div>
+<div class="card"><div class="icon">📞</div><h3>Call / WhatsApp</h3><p><a href="tel:+918269100710">8269100710</a></p><p><a target="_blank" href="https://wa.me/918269100710">Chat on WhatsApp →</a></p></div></div>
+<p style="text-align:center;margin-top:25px"><a class="btn primary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Old%20High%20Court%20near%20Giriraj%20Ji%20Temple%20Lashkar%20Gwalior">📍 Open Location in Google Maps</a></p></div></section>
 
-<footer>
-  <div class="footer-inner">
-    <div><div class="footer-title">Yash <span>Graphics</span></div><p>All Type of Printing & Graphic Design Solutions</p></div>
-    <div><p>📍 Old High Court, Near Giriraj Ji Temple, Lashkar, Gwalior</p><p>📞 8269100710</p></div>
-  </div>
-</footer>
-
-<a class="float" href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics,%20mujhe%20printing%20ki%20information%20chahiye." target="_blank">💬 WhatsApp</a>
-</body>
-</html>
+<footer><div class="wrap foot"><div><strong>Yash <b>Graphics</b></strong><p>All Type of Printing & Graphic Design Solutions</p></div><div><p>📞 8269100710</p><p>📍 Lashkar, Gwalior</p></div></div></footer>
+<a class="float" target="_blank" href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics,%20mujhe%20printing%20ki%20information%20chahiye.">💬 WhatsApp</a>
+</body></html>
