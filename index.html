@@ -1,689 +1,187 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yash Graphics | Gwalior Printing & Design</title>
-
 <style>
-*{
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  font-family:Arial,Helvetica,sans-serif;
-  background:#f5f7fb;
-  color:#172033;
-  line-height:1.6;
-}
-
-header{
-  position:sticky;
-  top:0;
-  z-index:1000;
-  background:#111827;
-  box-shadow:0 3px 15px rgba(0,0,0,.18);
-}
-
-.nav{
-  max-width:1200px;
-  margin:auto;
-  min-height:75px;
-  padding:10px 20px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-
-.logo{
-  height:58px;
-  width:auto;
-  max-width:210px;
-  object-fit:contain;
-}
-
-.links{
-  display:flex;
-  gap:25px;
-  align-items:center;
-}
-
-.links a{
-  color:white;
-  text-decoration:none;
-  font-size:15px;
-  font-weight:bold;
-}
-
-.links a:hover{
-  color:#ffb81c;
-}
-
-.hero{
-  background:
-  linear-gradient(120deg,rgba(9,16,35,.96),rgba(30,41,90,.88)),
-  url("logo.jpg") center/cover;
-  color:white;
-  padding:85px 20px;
-}
-
-.hero-inner{
-  max-width:1200px;
-  margin:auto;
-  display:grid;
-  grid-template-columns:1.15fr .85fr;
-  gap:45px;
-  align-items:center;
-}
-
-.badge{
-  display:inline-block;
-  background:#ffbd27;
-  color:#111827;
-  padding:7px 14px;
-  border-radius:30px;
-  font-size:12px;
-  font-weight:bold;
-  letter-spacing:.5px;
-  margin-bottom:18px;
-}
-
-.hero h1{
-  font-size:55px;
-  line-height:1.08;
-  margin-bottom:18px;
-}
-
-.hero h1 span{
-  color:#ffbd27;
-}
-
-.hero p{
-  font-size:18px;
-  color:#e5e7eb;
-  max-width:650px;
-  margin-bottom:25px;
-}
-
-.buttons{
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-}
-
-.btn{
-  display:inline-block;
-  padding:13px 21px;
-  border-radius:9px;
-  text-decoration:none;
-  font-weight:bold;
-  border:2px solid #ffbd27;
-  background:#ffbd27;
-  color:#111827;
-}
-
-.btn.outline{
-  background:transparent;
-  color:white;
-  border-color:white;
-}
-
-.btn:hover{
-  transform:translateY(-2px);
-}
-
-.hero-card{
-  background:rgba(255,255,255,.10);
-  border:1px solid rgba(255,255,255,.25);
-  border-radius:22px;
-  padding:25px;
-  backdrop-filter:blur(10px);
-}
-
-.hero-card img{
-  width:100%;
-  height:230px;
-  object-fit:cover;
-  border-radius:15px;
-  display:block;
-  margin-bottom:18px;
-}
-
-.hero-card h2{
-  margin-bottom:8px;
-}
-
-.hero-card p{
-  font-size:14px;
-  margin:0;
-}
-
-.section{
-  max-width:1200px;
-  margin:auto;
-  padding:75px 20px;
-}
-
-.section-title{
-  text-align:center;
-  margin-bottom:40px;
-}
-
-.section-title small{
-  color:#f59e0b;
-  font-weight:bold;
-  text-transform:uppercase;
-}
-
-.section-title h2{
-  font-size:36px;
-  margin:8px 0;
-}
-
-.section-title p{
-  color:#667085;
-}
-
-.cards{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:25px;
-}
-
-.card{
-  background:white;
-  border-radius:17px;
-  overflow:hidden;
-  box-shadow:0 7px 25px rgba(15,23,42,.10);
-  transition:.3s;
-}
-
-.card:hover{
-  transform:translateY(-7px);
-  box-shadow:0 15px 35px rgba(15,23,42,.17);
-}
-
-.card img{
-  width:100%;
-  height:210px;
-  object-fit:cover;
-  display:block;
-  background:#e9edf5;
-}
-
-.card-body{
-  padding:20px;
-}
-
-.card-body h3{
-  font-size:20px;
-  margin-bottom:7px;
-}
-
-.card-body p{
-  color:#667085;
-  font-size:14px;
-}
-
-.banner-box{
-  border-radius:22px;
-  overflow:hidden;
-  box-shadow:0 10px 35px rgba(0,0,0,.16);
-}
-
-.banner-box img{
-  width:100%;
-  display:block;
-  max-height:420px;
-  object-fit:cover;
-}
-
-.offer{
-  background:linear-gradient(135deg,#111827,#263b85);
-  color:white;
-  border-radius:22px;
-  padding:40px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:25px;
-}
-
-.offer h2{
-  font-size:30px;
-}
-
-.offer p{
-  color:#dbe2f0;
-}
-
-.contact-box{
-  background:white;
-  border-radius:22px;
-  padding:40px;
-  box-shadow:0 8px 30px rgba(15,23,42,.10);
-  text-align:center;
-}
-
-.contact-box h2{
-  font-size:32px;
-  margin-bottom:10px;
-}
-
-.contact-box p{
-  color:#667085;
-  margin-bottom:20px;
-}
-
-footer{
-  background:#111827;
-  color:white;
-  padding:35px 20px;
-  text-align:center;
-}
-
-footer strong{
-  color:#ffbd27;
-}
-
-.whatsapp{
-  position:fixed;
-  right:20px;
-  bottom:20px;
-  z-index:2000;
-  background:#25d366;
-  color:white;
-  width:58px;
-  height:58px;
-  border-radius:50%;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-decoration:none;
-  font-size:27px;
-  box-shadow:0 5px 20px rgba(0,0,0,.25);
-}
-
-@media(max-width:850px){
-
-  .links{
-    gap:12px;
-  }
-
-  .links a{
-    font-size:12px;
-  }
-
-  .hero-inner{
-    grid-template-columns:1fr;
-  }
-
-  .hero h1{
-    font-size:42px;
-  }
-
-  .cards{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .offer{
-    flex-direction:column;
-    align-items:flex-start;
-  }
-}
-
-@media(max-width:600px){
-
-  .nav{
-    min-height:65px;
-  }
-
-  .logo{
-    height:45px;
-    max-width:150px;
-  }
-
-  .links{
-    gap:8px;
-  }
-
-  .links a:nth-child(2){
-    display:none;
-  }
-
-  .hero{
-    padding:55px 15px;
-  }
-
-  .hero h1{
-    font-size:36px;
-  }
-
-  .hero p{
-    font-size:16px;
-  }
-
-  .section{
-    padding:55px 15px;
-  }
-
-  .section-title h2{
-    font-size:29px;
-  }
-
-  .cards{
-    grid-template-columns:1fr;
-  }
-
-  .card img{
-    height:230px;
-  }
-
-  .offer{
-    padding:28px;
-  }
-}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f5f7fb;color:#172033;line-height:1.55}
+a{text-decoration:none}.wrap{max-width:1200px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:99;background:#111827;box-shadow:0 3px 15px #0003}
+nav{min-height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{height:56px;max-width:210px;object-fit:contain}.links{display:flex;gap:22px}.links a{color:#fff;font-weight:bold;font-size:14px}
+.hero{padding:75px 0;color:#fff;background:linear-gradient(120deg,#091023f5,#1e295ae8),url("banner.jpg") center/cover}
+.heroGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}.badge{display:inline-block;background:#ffbd27;color:#111827;padding:7px 14px;border-radius:30px;font-size:12px;font-weight:bold;margin-bottom:18px}
+h1{font-size:55px;line-height:1.05;margin-bottom:18px}h1 span{color:#ffbd27}.hero p{font-size:18px;color:#e5e7eb;max-width:650px;margin-bottom:25px}
+.btn{display:inline-block;border:0;border-radius:9px;padding:12px 20px;background:#ffbd27;color:#111827;font-weight:bold;cursor:pointer}.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}.heroCard{padding:24px;border:1px solid #ffffff40;border-radius:22px;background:#ffffff1a}
+.heroCard img{width:100%;height:225px;object-fit:cover;border-radius:15px;margin-bottom:15px}
+.section{padding:65px 0}.title{text-align:center;margin-bottom:35px}.title small{color:#f59e0b;font-weight:bold}.title h2{font-size:35px;margin:8px}.title p{color:#667085}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card,.product{background:#fff;border-radius:17px;overflow:hidden;box-shadow:0 7px 25px #0f172a18;transition:.25s}.card:hover,.product:hover{transform:translateY(-5px)}
+.card img,.product img{width:100%;height:205px;object-fit:cover;background:#e9edf5}.body{padding:18px}.body p,.desc{color:#667085;font-size:14px}.body h3{margin-bottom:5px}
+.catalog{display:none}.catalog.active{display:block}.catHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.back{border:0;padding:10px 14px;border-radius:8px;font-weight:bold;cursor:pointer}
+.productGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product .body{display:flex;flex-direction:column;min-height:190px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.tag{font-size:11px;font-weight:bold;background:#eef2ff;padding:5px 8px;border-radius:20px}
+.order{margin-top:auto;width:100%;border:0;border-radius:8px;background:#25d366;color:white;padding:11px;font-weight:bold;cursor:pointer}
+.banner{border-radius:20px;overflow:hidden;box-shadow:0 10px 35px #0003}.banner img{width:100%;display:block;max-height:420px;object-fit:cover}
+.offer{background:linear-gradient(135deg,#111827,#263b85);color:#fff;border-radius:22px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:20px}.offer p{color:#dbe2f0}
+.contact{text-align:center;background:#fff;padding:38px;border-radius:20px;box-shadow:0 8px 30px #0f172a18}.address{margin-top:18px;background:#f5f7fb;padding:14px;border-radius:9px;color:#667085}
+footer{background:#111827;color:#fff;text-align:center;padding:32px}.yellow{color:#ffbd27}.wa{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;color:white;display:flex;align-items:center;justify-content:center;font-size:24px;z-index:100}
+.modal{display:none;position:fixed;inset:0;background:#000a;z-index:200;padding:18px;align-items:center;justify-content:center}.modal.show{display:flex}.box{background:#fff;width:min(650px,100%);border-radius:20px;padding:25px;position:relative}.close{position:absolute;right:14px;top:10px;border:0;width:36px;height:36px;border-radius:50%;font-size:22px;cursor:pointer}.box h2{margin-right:40px}.info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.info div{background:#f5f7fb;padding:12px;border-radius:9px}.info strong{display:block;color:#667085;font-size:11px}.qty{width:100%;padding:12px;border:1px solid #d5dbe7;border-radius:9px;margin:8px 0 15px}.orderBig{width:100%;padding:14px;border:0;border-radius:9px;background:#25d366;color:white;font-weight:bold;font-size:16px}
+@media(max-width:850px){.heroGrid{grid-template-columns:1fr}.grid,.productGrid{grid-template-columns:repeat(2,1fr)}h1{font-size:44px}.offer{flex-direction:column;align-items:flex-start}}
+@media(max-width:600px){.wrap{padding:0 14px}.logo{height:44px;max-width:155px}.links{gap:9px}.links a{font-size:11px}.links a:nth-child(2){display:none}.hero{padding:55px 0}h1{font-size:36px}.hero p{font-size:16px}.section{padding:50px 0}.title h2{font-size:29px}.grid,.productGrid{grid-template-columns:1fr}.catHead{align-items:flex-start;gap:12px;flex-direction:column}.info{grid-template-columns:1fr}}
 </style>
 </head>
-
 <body>
 
-<header>
-  <div class="nav">
-
-    <a href="#home">
-      <img src="logo.JPG" class="logo" alt="Yash Graphics Logo">
-    </a>
-
-    <nav class="links">
-      <a href="#services">Services</a>
-      <a href="#offers">Offers</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
-  </div>
-</header>
-
-
-<!-- HERO -->
-<section class="hero" id="home">
-
-  <div class="hero-inner">
-
-    <div>
-
-      <span class="badge">
-        GWALIOR • PRINTING • DESIGN • BRANDING
-      </span>
-
-      <h1>
-        YASH<br>
-        <span>GRAPHICS</span>
-      </h1>
-
-      <p>
-        All Type of Printing & Graphic Design Solutions —
-        professional printing for businesses, shops,
-        events, schools and personal needs.
-      </p>
-
-      <div class="buttons">
-
-        <a class="btn"
-           href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics%2C%20I%20want%20to%20place%20a%20printing%20order."
-           target="_blank">
-           WhatsApp Order
-        </a>
-
-        <a class="btn outline" href="tel:8269100710">
-          Call 8269100710
-        </a>
-
-      </div>
-
-    </div>
-
-
-    <div class="hero-card">
-
-      <img src="logo.JPG" alt="Yash Graphics Printing Services">
-
-      <h2>Yash Graphics</h2>
-
-      <p>
-        Design • Print • Branding<br>
-        Fast • Professional • Reliable
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- SERVICES -->
-<section class="section" id="services">
-
-  <div class="section-title">
-
-    <small>Our Services</small>
-
-    <h2>Everything You Need to Print</h2>
-
-    <p>
-      Quality printing solutions for business,
-      personal and promotional requirements.
-    </p>
-
-  </div>
-
-
-  <div class="cards">
-
-
-    <div class="card">
-
-      <img src="visiting-card.jpg"
-           alt="Visiting Card Printing">
-
-      <div class="card-body">
-        <h3>Visiting Cards</h3>
-        <p>
-          Premium business cards with professional
-          finishing and attractive designs.
-        </p>
-      </div>
-
-    </div>
-
-
-    <div class="card">
-
-      <img src="sticker.jpg"
-           alt="Sticker and Label Printing">
-
-      <div class="card-body">
-        <h3>Stickers & Labels</h3>
-        <p>
-          Product labels, branding stickers,
-          packaging stickers and custom labels.
-        </p>
-      </div>
-
-    </div>
-
-
-    <div class="card">
-
-      <img src="banner.jpg"
-           alt="Flex Banner Printing">
-
-      <div class="card-body">
-        <h3>Flex & Banners</h3>
-        <p>
-          Shop boards, promotional banners,
-          event flex and advertising printing.
-        </p>
-      </div>
-
-    </div>
-
-
-    <div class="card">
-
-      <img src="brochure.jpg"
-           alt="Brochure Printing">
-
-      <div class="card-body">
-        <h3>Brochure & Menu</h3>
-        <p>
-          Professional brochures, menus,
-          catalogues and promotional material.
-        </p>
-      </div>
-
-    </div>
-
-
-    <div class="card">
-
-      <img src="tshirt-print.jpg"
-           alt="T Shirt Printing">
-
-      <div class="card-body">
-        <h3>T-Shirt Printing</h3>
-        <p>
-          Custom printed T-shirts for businesses,
-          events, teams and special occasions.
-        </p>
-      </div>
-
-    </div>
-
-
-    <div class="card">
-
-      <img src="mug-print.jpg"
-           alt="Mug Printing">
-
-      <div class="card-body">
-        <h3>Photo Mug Printing</h3>
-        <p>
-          Personalized mugs for gifts,
-          birthdays, businesses and special events.
-        </p>
-      </div>
-
-    </div>
-
-
-  </div>
-
-</section>
-
-
-<!-- BANNER -->
-<section class="section">
-
-  <div class="banner-box">
-
-    <img src="banner.jpg"
-         alt="Yash Graphics Printing Banner">
-
-  </div>
-
-</section>
-
-
-<!-- OFFERS -->
-<section class="section" id="offers">
-
-  <div class="offer">
-
-    <div>
-
-      <h2>Need Printing? Let's Talk.</h2>
-
-      <p>
-        Send your requirement on WhatsApp and
-        get a quick response from Yash Graphics.
-      </p>
-
-    </div>
-
-    <a class="btn"
-       href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics%2C%20I%20need%20a%20printing%20quotation."
-       target="_blank">
-       Get Quote on WhatsApp
-    </a>
-
-  </div>
-
-</section>
-
-
-<!-- CONTACT -->
-<section class="section" id="contact">
-
-  <div class="contact-box">
-
-    <h2>Contact Yash Graphics</h2>
-
-    <p>
-      Printing • Graphic Design • Branding
-    </p>
-
-    <div class="buttons"
-         style="justify-content:center;">
-
-      <a class="btn"
-         href="tel:8269100710">
-         📞 Call 8269100710
-      </a>
-
-      <a class="btn"
-         href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics"
-         target="_blank">
-         💬 WhatsApp
-      </a>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<footer>
-
-  <p>
-    © 2026 <strong>Yash Graphics</strong> —
-    A Printing Hub...
-  </p>
-
-  <p>
-    Printing • Design • Branding
-  </p>
-
-</footer>
-
-
-<a class="whatsapp"
-   href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics"
-   target="_blank"
-   aria-label="WhatsApp">
-   ☎
-</a>
-
-
+<header><div class="wrap"><nav>
+<a href="#home"><img class="logo" src="logo.JPG" alt="Yash Graphics Logo"></a>
+<div class="links"><a href="#services">Services</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+
+<section class="hero" id="home"><div class="wrap heroGrid">
+<div><span class="badge">GWALIOR • PRINTING • DESIGN • BRANDING</span>
+<h1>YASH<br><span>GRAPHICS</span></h1>
+<p>All Type of Printing & Graphic Design Solutions — professional printing for businesses, shops, events, schools and personal needs.</p>
+<div class="buttons"><a class="btn" href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics%2C%20I%20want%20to%20place%20a%20printing%20order." target="_blank">WhatsApp Order</a><a class="btn out" href="tel:8269100710">Call 8269100710</a></div>
+</div>
+<div class="heroCard"><img src="logo.JPG" alt="Yash Graphics"><h2>Yash Graphics</h2><p>Design • Print • Branding<br>Fast • Professional • Reliable</p></div>
+</div></section>
+
+<section class="section" id="services"><div class="wrap">
+<div class="title"><small>OUR CATALOGUE</small><h2>Choose Your Printing Product</h2><p>Product par click kijiye, types dekhiye aur direct WhatsApp enquiry bhejiye.</p></div>
+<div class="grid" id="categories"></div>
+</div></section>
+
+<section class="section catalog" id="catalogue"><div class="wrap">
+<div class="catHead"><div><small id="catSmall"></small><h2 id="catTitle"></h2><p id="catDesc" class="desc"></p></div><button class="back" onclick="backToCategories()">← All Categories</button></div>
+<div class="productGrid" id="products"></div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="banner"><img src="banner.jpg" alt="Yash Graphics Printing"></div></div></section>
+
+<section class="section"><div class="wrap"><div class="offer"><div><h2>Need Printing? Let's Talk.</h2><p>Product select karke direct WhatsApp par enquiry/order bhejiye.</p></div><a class="btn" href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics%2C%20I%20need%20a%20printing%20quotation." target="_blank">Get Quote on WhatsApp</a></div></div></section>
+
+<section class="section" id="contact"><div class="wrap"><div class="contact"><h2>Contact Yash Graphics</h2><p>Printing • Graphic Design • Branding</p><div class="buttons" style="justify-content:center;margin-top:18px"><a class="btn" href="tel:8269100710">📞 Call 8269100710</a><a class="btn" href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics" target="_blank">💬 WhatsApp</a></div><div class="address">📍 Old High Court, near Girraj Ji Temple, Lashkar, Gwalior</div></div></div></section>
+
+<footer><p>© 2026 <strong class="yellow">Yash Graphics</strong> — A Printing Hub...</p><p>Printing • Design • Branding</p></footer>
+<a class="wa" href="https://wa.me/918269100710?text=Hello%20Yash%20Graphics" target="_blank">☘</a>
+
+<div class="modal" id="modal"><div class="box"><button class="close" onclick="closeModal()">×</button><h2 id="mTitle"></h2><p id="mDesc" class="desc"></p><div class="info"><div><strong>Material / Finish</strong><span id="mFinish"></span></div><div><strong>Typical Use</strong><span id="mUse"></span></div></div><label><b>Quantity</b></label><input class="qty" id="qty" type="number" min="1" value="500"><button class="orderBig" onclick="orderNow()">🟢 Order / Get Price on WhatsApp</button></div></div>
+
+<script>
+const WA="918269100710";
+const data=[
+{id:"visiting",name:"Visiting Cards",image:"visiting-card.jpg",desc:"Premium business cards in multiple finishes.",items:[
+["Texture Visiting Card","Textured premium surface with rich feel.","Texture / premium paper","Business branding"],
+["NT Visiting Card","Clean professional everyday card.","NT finish","Daily business use"],
+["UV Visiting Card","Glossy UV highlights for premium branding.","Spot UV","Luxury branding"],
+["Matt Visiting Card","Elegant smooth non-glossy finish.","Matt finish","Corporate use"],
+["Gloss Visiting Card","Bright glossy finish with vibrant colours.","Gloss finish","Promotional use"],
+["Velvet Visiting Card","Soft-touch luxury premium finish.","Velvet / soft-touch","Luxury branding"],
+["Golden Foil Visiting Card","Metallic gold foil details.","Golden foil","Premium brands"],
+["Silver Foil Visiting Card","Metallic silver foil details.","Silver foil","Corporate & luxury"],
+["Transparent Visiting Card","Unique transparent-style card.","Transparent material","Creative branding"],
+["PVC Visiting Card","Durable plastic-style card.","PVC","Long-lasting cards"],
+["Premium Luxury Visiting Card","Special premium finish combinations.","Luxury finish","High-end branding"]
+]},
+{id:"stickers",name:"Stickers & Labels",image:"sticker.jpg",desc:"Product labels, branding stickers and custom adhesive printing.",items:[
+["Product Label Sticker","Custom labels for bottles, boxes and products.","Self-adhesive","Product packaging"],
+["Round Sticker","Round stickers for branding and packaging.","Sticker paper / vinyl","Branding"],
+["Transparent Sticker","Clean transparent-background look.","Transparent sticker","Bottles & glass"],
+["Vinyl Sticker","Strong adhesive sticker for many surfaces.","Vinyl","Outdoor & promotion"],
+["Bottle Label","Custom labels for bottles and products.","Label stock","Packaging"],
+["Packaging Sticker","Branding stickers for boxes and parcels.","Self-adhesive","Packaging"]
+]},
+{id:"flex",name:"Flex & Banners",image:"banner.jpg",desc:"Advertising banners, shop promotions and event printing.",items:[
+["Flex Banner","High-impact flex for promotions and events.","Flex media","Advertising"],
+["Shop Banner","Custom shop promotion and offer banner.","Flex / banner","Shop advertising"],
+["Event Banner","Birthday, wedding, school and event banners.","Flex","Events"],
+["Promotional Banner","Marketing and offer banners.","Flex","Sales & promotion"],
+["Poster Printing","Large-format promotional posters.","Poster media","Advertising"]
+]},
+{id:"brochure",name:"Brochure, Flyer & Menu",image:"brochure.jpg",desc:"Professional marketing and information printing.",items:[
+["Tri-Fold Brochure","Compact folded business brochure.","Art paper / brochure stock","Business promotion"],
+["Corporate Brochure","Premium company profile brochure.","Premium paper","Corporate branding"],
+["Flyer / Pamphlet","Affordable promotional flyers.","Paper stock","Offers & advertising"],
+["Restaurant Menu","Custom restaurant and cafe menus.","Menu paper","Restaurants & cafes"],
+["Product Catalogue","Multi-page product/service catalogue.","Premium paper","Product presentation"],
+["Price List","Professional printed rate cards.","Paper stock","Business use"]
+]},
+{id:"apparel",name:"T-Shirt Printing",image:"tshirt-print.jpg",desc:"Custom apparel for events, teams and branding.",items:[
+["Custom T-Shirt","Personalized T-shirt with your design.","Printed textile","Personal & events"],
+["Business T-Shirt","Branded staff and promotional T-shirts.","Printed textile","Business branding"],
+["Event T-Shirt","Custom shirts for events and groups.","Printed textile","Events & teams"]
+]},
+{id:"mug",name:"Mug Printing",image:"mug-print.jpg",desc:"Personalized photo and branding mugs.",items:[
+["Photo Mug","Personal photo or design printed on mug.","Ceramic mug","Gifts & memories"],
+["Business Logo Mug","Company logo and branding on mug.","Ceramic mug","Corporate gifts"],
+["Custom Gift Mug","Custom text, photo or artwork.","Ceramic mug","Birthday & gifts"]
+]},
+{id:"wedding",name:"Wedding & Invitation Printing",image:"brochure.jpg",desc:"Wedding, birthday, engagement and event stationery.",items:[
+["Wedding Invitation Card","Elegant invitation card for weddings.","Invitation paper","Wedding"],
+["Birthday Invitation","Custom birthday invitation cards.","Invitation paper","Birthday"],
+["Engagement Invitation","Premium engagement invitation.","Invitation paper","Engagement"],
+["Thank You Card","Custom thank-you cards.","Card stock","Events & gifting"],
+["Wedding Envelope","Printed or branded invitation envelopes.","Envelope paper","Wedding stationery"]
+]},
+{id:"office",name:"Office & Business Printing",image:"brochure.jpg",desc:"Professional stationery for offices, shops and businesses.",items:[
+["Letterhead","Branded business letterhead printing.","Paper stock","Office stationery"],
+["Bill Book","Custom printed bill/invoice books.","Book paper","Shops & businesses"],
+["Invoice Book","Business invoice books with custom details.","Book paper","Business accounting"],
+["Envelope","Branded office envelopes.","Envelope paper","Office correspondence"],
+["ID Card","Employee or student identity cards.","PVC / card stock","Schools & offices"],
+["Certificate","Professional certificate printing.","Certificate paper","Schools & events"]
+]},
+{id:"branding",name:"Branding & Packaging",image:"sticker.jpg",desc:"Print products that make your brand look professional.",items:[
+["Product Packaging","Printed packaging solutions.","Packaging stock","Product branding"],
+["Hang Tag","Custom product tags for retail and clothing.","Card stock","Retail & garments"],
+["Thank You Card","Brand thank-you inserts.","Card stock","E-commerce & retail"],
+["Paper Bag","Branded paper bags.","Paper bag stock","Retail packaging"],
+["Branding Card","Insert cards for jewellery, clothing and products.","Card stock","Product branding"]
+]}
+];
+
+let selected=null;
+
+function img(src){return `<img src="${src}" alt="Yash Graphics product" onerror="this.src='logo.JPG'">`}
+function render(){
+document.getElementById("categories").innerHTML=data.map(c=>`<div class="card" onclick="openCat('${c.id}')">${img(c.image)}<div class="body"><h3>${c.name}</h3><p>${c.desc}</p><b style="display:block;margin-top:10px">View products →</b></div></div>`).join("");
+}
+function openCat(id){
+const c=data.find(x=>x.id===id);if(!c)return;
+document.getElementById("catSmall").textContent="PRODUCT OPTIONS";
+document.getElementById("catTitle").textContent=c.name;
+document.getElementById("catDesc").textContent=c.desc;
+document.getElementById("products").innerHTML=c.items.map((p,i)=>`<div class="product">${img(c.image)}<div class="body"><h3>${p[0]}</h3><p>${p[1]}</p><div class="tags"><span class="tag">${p[2]}</span><span class="tag">${p[3]}</span></div><button class="order" onclick="openProduct('${c.id}',${i})">Order / Get Price on WhatsApp</button></div></div>`).join("");
+document.getElementById("services").style.display="none";
+document.getElementById("catalogue").classList.add("active");
+document.getElementById("catalogue").scrollIntoView({behavior:"smooth"});
+}
+function backToCategories(){
+document.getElementById("catalogue").classList.remove("active");
+document.getElementById("services").style.display="block";
+document.getElementById("services").scrollIntoView({behavior:"smooth"});
+}
+function openProduct(cid,i){
+const c=data.find(x=>x.id===cid),p=c.items[i];
+selected={category:c.name,p:p};
+document.getElementById("mTitle").textContent=p[0];
+document.getElementById("mDesc").textContent=p[1];
+document.getElementById("mFinish").textContent=p[2];
+document.getElementById("mUse").textContent=p[3];
+document.getElementById("qty").value=500;
+document.getElementById("modal").classList.add("show");
+}
+function closeModal(){document.getElementById("modal").classList.remove("show")}
+function orderNow(){
+if(!selected)return;
+const qty=document.getElementById("qty").value||"Not specified",p=selected.p;
+const text=`Hello Yash Graphics,%0A%0AMujhe printing ke liye enquiry/order karna hai.%0A%0AProduct: ${encodeURIComponent(p[0])}%0ACategory: ${encodeURIComponent(selected.category)}%0AQuantity: ${encodeURIComponent(qty)}%0AMaterial/Finish: ${encodeURIComponent(p[2])}%0AUse: ${encodeURIComponent(p[3])}%0A%0APlease price aur available options bataiye.`;
+window.open(`https://wa.me/${WA}?text=${text}`,"_blank");
+}
+document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal()});
+render();
+</script>
 </body>
 </html>
